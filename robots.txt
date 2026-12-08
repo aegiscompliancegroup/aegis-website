@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aegiscompliancegroup.co.uk/sitemap.xml
